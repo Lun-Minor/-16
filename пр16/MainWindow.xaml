@@ -1,0 +1,16 @@
+﻿<Window x:Class="пр16.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:пр16"
+     Title="Roguelike" Height="600" Width="900"
+        WindowStartupLocation="CenterScreen"
+        Background="#240003">
+
+    <Grid>
+        <TextBlock Text="ROGUELIKE" FontSize="70" FontWeight="Bold" Foreground="	#6D131B" HorizontalAlignment="Center" Margin="50"/>
+        <Button Content="НАЧАТЬ ИГРУ" FontSize="28" FontWeight="Bold" Width="250" Height="70" 
+                HorizontalAlignment="Center" VerticalAlignment="Center" Click="StartGame_Click" Background="#602026"/>
+    </Grid>
+</Window>
